@@ -4101,6 +4101,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0088_01",
                 "vo": "天馬 司、草薙 寧々"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0088_01",
+                "vo": "白石 杏、神代 類"
             }
         ],
         "unit": [
@@ -10020,6 +10025,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0167_03",
                 "vo": "青柳 冬弥"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0167_01",
+                "vo": "MEIKO、白石 杏、東雲 彰人、神代 類"
             }
         ],
         "unit": [
@@ -10637,6 +10647,11 @@
                 "type": "バーチャル・シンガーver.",
                 "assetbundleName": "vs_0175_01",
                 "vo": "GUMI"
+            },
+            {
+                "type": "コネクトライブ(DAY1/DAY2)ver.",
+                "assetbundleName": "cl_0175_01",
+                "vo": "鏡音 レン、MEIKO、日野森 志歩、桐谷 遥、白石 杏、東雲 彰人、神代 類、東雲 絵名"
             }
         ],
         "unit": [
@@ -11203,6 +11218,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0183_02",
                 "vo": "神代 類"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0183_01",
+                "vo": "東雲 彰人、神代 類"
             }
         ],
         "unit": [
@@ -17917,6 +17937,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0277_05",
                 "vo": "KAITO"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0277_01",
+                "vo": "白石 杏、東雲 絵名"
             }
         ],
         "unit": [
@@ -18182,6 +18207,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0281_01",
                 "vo": "桃井 愛莉"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0281_01",
+                "vo": "MEIKO、桐谷 遥"
             }
         ],
         "unit": [
@@ -18725,6 +18755,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0289_05",
                 "vo": "MEIKO"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0289_01",
+                "vo": "MEIKO、日野森 志歩、神代 類、東雲 絵名"
             }
         ],
         "unit": [
@@ -18855,6 +18890,11 @@
                 "type": "セカイver.",
                 "assetbundleName": "se_0291_01",
                 "vo": "初音 ミク、MEIKO、小豆沢 こはね、白石 杏"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0291_01",
+                "vo": "鏡音 レン、MEIKO"
             }
         ],
         "unit": [
@@ -33824,6 +33864,11 @@
                 "type": "バーチャル・シンガーver.",
                 "assetbundleName": "vs_0519_01",
                 "vo": "鏡音 レン"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0519_01",
+                "vo": "鏡音 レン、東雲 彰人"
             }
         ],
         "unit": [
@@ -38122,6 +38167,11 @@
                 "type": "セカイver.",
                 "assetbundleName": "se_0586_01",
                 "vo": "KAITO、小豆沢 こはね、白石 杏、東雲 彰人、青柳 冬弥"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0586_01",
+                "vo": "鏡音 レン、桐谷 遥、白石 杏、東雲 彰人"
             }
         ],
         "unit": [
@@ -38941,6 +38991,11 @@
                 "type": "セカイver.",
                 "assetbundleName": "se_0601_01",
                 "vo": "鏡音 レン、花里 みのり、桐谷 遥、桃井 愛莉、日野森 雫"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0601_01",
+                "vo": "日野森 志歩、桐谷 遥"
             }
         ],
         "unit": [
@@ -39224,6 +39279,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0606_02",
                 "vo": "暁山 瑞希"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0606_01",
+                "vo": "日野森 志歩、東雲 絵名"
             }
         ],
         "unit": [
@@ -47889,6 +47949,11 @@
                 "type": "セカイver.",
                 "assetbundleName": "se_0751_01",
                 "vo": "鏡音 レン、星乃 一歌、天馬 咲希、望月 穂波、日野森 志歩"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0751_01",
+                "vo": "鏡音 レン、日野森 志歩、桐谷 遥、東雲 絵名"
             }
         ],
         "unit": [
@@ -49951,6 +50016,70 @@
         "releaseAt": "2026/11/23 15:00:00",
         "basePoint": 114,
         "originalLink": "https://www.youtube.com/watch?v=ta9zslmSRqg",
+        "isNewlyWrittenMusic": false,
+        "isFullLength": false,
+        "collaboration": "無し",
+        "isLimitedTimeMusic": false
+    },
+    {
+        "id": 797,
+        "assetbundleName": "jacket_s_797",
+        "title": "ラプラスショコラ",
+        "pronunciation": "らぷらすしょこら",
+        "vocals": [
+            {
+                "type": "バーチャル・シンガーver.",
+                "assetbundleName": "vs_0797_01",
+                "vo": "初音 ミク"
+            },
+            {
+                "type": "セカイver.",
+                "assetbundleName": "se_0797_01",
+                "vo": "初音 ミク、花里 みのり、桐谷 遥、桃井 愛莉、日野森 雫"
+            }
+        ],
+        "unit": [
+            "MORE MORE JUMP！"
+        ],
+        "categories": [
+            "静止画"
+        ],
+        "time": 111,
+        "currentTime": 111.4,
+        "levels": [
+            {
+                "difficulty": "easy",
+                "playLevel": 6,
+                "totalNotes": 204
+            },
+            {
+                "difficulty": "normal",
+                "playLevel": 12,
+                "totalNotes": 263
+            },
+            {
+                "difficulty": "hard",
+                "playLevel": 18,
+                "totalNotes": 483
+            },
+            {
+                "difficulty": "expert",
+                "playLevel": 25,
+                "totalNotes": 832
+            },
+            {
+                "difficulty": "master",
+                "playLevel": 30,
+                "totalNotes": 998
+            }
+        ],
+        "lyricist": "Kai",
+        "composer": "Kai",
+        "arranger": "Kai",
+        "event": "無し",
+        "releaseAt": "2026/12/01 15:00:00",
+        "basePoint": 110,
+        "originalLink": "https://www.youtube.com/watch?v=easT0DZDAs8&t",
         "isNewlyWrittenMusic": false,
         "isFullLength": false,
         "collaboration": "無し",
