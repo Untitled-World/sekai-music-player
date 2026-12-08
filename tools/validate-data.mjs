@@ -130,10 +130,14 @@ function validateMusic(music) {
           problem(`${vat}がオブジェクトではありません`);
           return;
         }
-        for (const key of ['type', 'vo', 'assetbundleName']) {
+        for (const key of ['type', 'assetbundleName']) {
           if (!isNonEmptyString(vocal[key])) {
             problem(`${vat}の${key}が空、または文字列ではありません`);
           }
+        }
+        // voはInst.ver.では歌唱者がいないため空文字列が正しい形。文字列であることだけを見る
+        if (typeof vocal.vo !== 'string') {
+          problem(`${vat}のvoが文字列ではありません`);
         }
         if (isNonEmptyString(vocal.assetbundleName)) {
           if (vocalBundles.has(vocal.assetbundleName)) {
@@ -176,8 +180,9 @@ function validateMusic(music) {
         problem(`${at}の${key}が文字列ではありません`);
       }
     }
-    if (typeof row.basePoint !== 'number') {
-      problem(`${at}のbasePointが数値ではありません`);
+    // basePointは未設定の楽曲では空文字列になるため、数値または空文字列を許容する
+    if (typeof row.basePoint !== 'number' && row.basePoint !== '') {
+      problem(`${at}のbasePointが数値でも空文字列でもありません`);
     }
     for (const key of ['isNewlyWrittenMusic', 'isFullLength', 'isLimitedTimeMusic']) {
       if (typeof row[key] !== 'boolean') {
