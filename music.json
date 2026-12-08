@@ -48966,6 +48966,70 @@
         "isLimitedTimeMusic": false
     },
     {
+        "id": 769,
+        "assetbundleName": "jacket_s_769",
+        "title": "PERFECT GREEN。",
+        "pronunciation": "ぱーふぇくとぐりーん",
+        "vocals": [
+            {
+                "type": "バーチャル・シンガーver.",
+                "assetbundleName": "vs_0769_01",
+                "vo": "鏡音 リン、可不、chorus：flower"
+            },
+            {
+                "type": "セカイver.",
+                "assetbundleName": "se_0769_01",
+                "vo": "青柳 冬弥、鏡音 リン、小豆沢 こはね、白石 杏、東雲 彰人"
+            }
+        ],
+        "unit": [
+            "Vivid BAD SQUAD"
+        ],
+        "categories": [
+            "3DMV"
+        ],
+        "time": 95,
+        "currentTime": 95.6,
+        "levels": [
+            {
+                "difficulty": "easy",
+                "playLevel": 6,
+                "totalNotes": 159
+            },
+            {
+                "difficulty": "normal",
+                "playLevel": 12,
+                "totalNotes": 232
+            },
+            {
+                "difficulty": "hard",
+                "playLevel": 17,
+                "totalNotes": 524
+            },
+            {
+                "difficulty": "expert",
+                "playLevel": 24,
+                "totalNotes": 787
+            },
+            {
+                "difficulty": "master",
+                "playLevel": 29,
+                "totalNotes": 822
+            }
+        ],
+        "lyricist": "A4。",
+        "composer": "A4。",
+        "arranger": "A4。",
+        "event": "Spark the Pulse",
+        "releaseAt": "2026/12/09 22:05:00",
+        "basePoint": 106,
+        "originalLink": "無し",
+        "isNewlyWrittenMusic": true,
+        "isFullLength": false,
+        "collaboration": "無し",
+        "isLimitedTimeMusic": false
+    },
+    {
         "id": 773,
         "assetbundleName": "jacket_s_773",
         "title": "ダーリン",
