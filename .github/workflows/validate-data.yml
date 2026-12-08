@@ -1,0 +1,32 @@
+name: validate-data
+
+on:
+  pull_request:
+    paths:
+      - music.json
+      - song-lyrics.json
+      - tools/validate-data.mjs
+      - .github/workflows/validate-data.yml
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      # 楽曲数の急減チェック用に、PRのベース側のmusic.jsonを取り出す
+      - name: ベース側music.jsonの取得
+        if: github.event_name == 'pull_request'
+        run: git show "${{ github.event.pull_request.base.sha }}:music.json" > "$RUNNER_TEMP/base-music.json"
+      - name: データ検証
+        run: |
+          if [ -f "$RUNNER_TEMP/base-music.json" ]; then
+            node tools/validate-data.mjs "$RUNNER_TEMP/base-music.json"
+          else
+            node tools/validate-data.mjs
+          fi
