@@ -47,7 +47,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 25,
+                "playLevel": 26,
                 "totalNotes": 1353,
                 "appendReleaseAt": "2023/09/30 00:00:00"
             }
@@ -123,7 +123,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 1040,
                 "appendReleaseAt": "2024/12/11 11:30:00"
             }
@@ -284,17 +284,17 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 808
             },
             {
                 "difficulty": "master",
-                "playLevel": 32,
+                "playLevel": 33,
                 "totalNotes": 1060
             },
             {
                 "difficulty": "append",
-                "playLevel": 34,
+                "playLevel": 33,
                 "totalNotes": 1351,
                 "appendReleaseAt": "2023/09/30 00:00:00"
             }
@@ -539,7 +539,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 31,
+                "playLevel": 30,
                 "totalNotes": 884,
                 "appendReleaseAt": "2026/02/10 11:30:00"
             }
@@ -695,7 +695,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 29,
+                "playLevel": 30,
                 "totalNotes": 902
             }
         ],
@@ -844,7 +844,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 1000,
                 "appendReleaseAt": "2024/01/09 11:00:00"
             }
@@ -1447,7 +1447,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 25,
+                "playLevel": 26,
                 "totalNotes": 1126,
                 "appendReleaseAt": "2024/07/31 11:00:00"
             }
@@ -1636,7 +1636,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 27,
+                "playLevel": 26,
                 "totalNotes": 1039,
                 "appendReleaseAt": "2025/08/29 15:30:00"
             }
@@ -1696,7 +1696,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 31,
+                "playLevel": 32,
                 "totalNotes": 1174
             }
         ],
@@ -2379,7 +2379,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 30,
+                "playLevel": 31,
                 "totalNotes": 973
             }
         ],
@@ -3054,7 +3054,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 27,
+                "playLevel": 28,
                 "totalNotes": 959
             }
         ],
@@ -3619,7 +3619,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 31,
+                "playLevel": 32,
                 "totalNotes": 1092
             }
         ],
@@ -3758,8 +3758,14 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 27,
+                "playLevel": 28,
                 "totalNotes": 1016
+            },
+            {
+                "difficulty": "append",
+                "playLevel": 27,
+                "totalNotes": 967,
+                "appendReleaseAt": ""
             }
         ],
         "lyricist": "市瀬るぽ",
@@ -4220,12 +4226,12 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 918
             },
             {
                 "difficulty": "append",
-                "playLevel": 26,
+                "playLevel": 27,
                 "totalNotes": 1028,
                 "appendReleaseAt": "2024/05/09 11:00:00"
             }
@@ -5231,7 +5237,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 27,
+                "playLevel": 28,
                 "totalNotes": 1053
             }
         ],
@@ -5445,7 +5451,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 28,
+                "playLevel": 27,
                 "totalNotes": 1054,
                 "appendReleaseAt": "2025/01/21 11:45:00"
             }
@@ -6217,7 +6223,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 26,
+                "playLevel": 25,
                 "totalNotes": 1216,
                 "appendReleaseAt": "2023/11/08 11:00:00"
             }
@@ -6714,7 +6720,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 27,
+                "playLevel": 28,
                 "totalNotes": 1074
             }
         ],
@@ -6920,7 +6926,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 29,
+                "playLevel": 30,
                 "totalNotes": 800
             },
             {
@@ -7017,7 +7023,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 33,
+                "playLevel": 34,
                 "totalNotes": 1631,
                 "appendReleaseAt": "2023/09/30 00:00:00"
             }
@@ -7077,7 +7083,7 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 1260
             },
             {
@@ -7314,7 +7320,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 34,
+                "playLevel": 35,
                 "totalNotes": 1742
             }
         ],
@@ -8383,7 +8389,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 26,
+                "playLevel": 27,
                 "totalNotes": 814
             }
         ],
@@ -8775,7 +8781,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 26,
+                "playLevel": 27,
                 "totalNotes": 703
             },
             {
@@ -8840,7 +8846,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 859
             },
             {
@@ -9119,7 +9125,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 32,
+                "playLevel": 33,
                 "totalNotes": 1643,
                 "appendReleaseAt": "2024/01/23 11:00:00"
             }
@@ -9727,12 +9733,12 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 31,
+                "playLevel": 32,
                 "totalNotes": 1553
             },
             {
                 "difficulty": "master",
-                "playLevel": 35,
+                "playLevel": 36,
                 "totalNotes": 1948
             }
         ],
@@ -9850,7 +9856,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 35,
+                "playLevel": 36,
                 "totalNotes": 1888
             }
         ],
@@ -10685,7 +10691,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 32,
+                "playLevel": 33,
                 "totalNotes": 1654
             }
         ],
@@ -10739,12 +10745,12 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 31,
+                "playLevel": 32,
                 "totalNotes": 1730
             },
             {
                 "difficulty": "master",
-                "playLevel": 35,
+                "playLevel": 36,
                 "totalNotes": 1819
             }
         ],
@@ -11176,7 +11182,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 30,
+                "playLevel": 29,
                 "totalNotes": 1189,
                 "appendReleaseAt": "2024/09/10 11:00:00"
             }
@@ -11257,7 +11263,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 32,
+                "playLevel": 31,
                 "totalNotes": 1118
             }
         ],
@@ -11317,7 +11323,7 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 25,
+                "playLevel": 26,
                 "totalNotes": 900
             },
             {
@@ -11435,12 +11441,12 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 1581
             },
             {
                 "difficulty": "master",
-                "playLevel": 33,
+                "playLevel": 34,
                 "totalNotes": 2021
             }
         ],
@@ -14499,7 +14505,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 26,
+                "playLevel": 25,
                 "totalNotes": 860
             }
         ],
@@ -15135,7 +15141,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 26,
+                "playLevel": 27,
                 "totalNotes": 662
             }
         ],
@@ -15868,7 +15874,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 26,
+                "playLevel": 25,
                 "totalNotes": 997
             }
         ],
@@ -16018,7 +16024,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 33,
+                "playLevel": 34,
                 "totalNotes": 1521
             }
         ],
@@ -16077,7 +16083,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 35,
+                "playLevel": 36,
                 "totalNotes": 1763
             }
         ],
@@ -16287,7 +16293,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 29,
+                "playLevel": 30,
                 "totalNotes": 1352,
                 "appendReleaseAt": "2024/01/31 19:00:00"
             }
@@ -18934,7 +18940,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 31,
+                "playLevel": 32,
                 "totalNotes": 1744,
                 "appendReleaseAt": "2023/09/30 00:00:00"
             }
@@ -18999,7 +19005,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 24,
+                "playLevel": 23,
                 "totalNotes": 791,
                 "appendReleaseAt": "2025/03/30 11:30:00"
             }
@@ -19746,7 +19752,7 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 25,
+                "playLevel": 26,
                 "totalNotes": 1098
             },
             {
@@ -19826,7 +19832,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 33,
+                "playLevel": 34,
                 "totalNotes": 1572,
                 "appendReleaseAt": "2023/09/30 00:00:00"
             }
@@ -20304,7 +20310,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 25,
+                "playLevel": 24,
                 "totalNotes": 717,
                 "appendReleaseAt": "2025/09/19 11:30:00"
             }
@@ -21429,7 +21435,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 32,
+                "playLevel": 33,
                 "totalNotes": 1626
             }
         ],
@@ -21483,7 +21489,7 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 31,
+                "playLevel": 32,
                 "totalNotes": 1539
             },
             {
@@ -24398,7 +24404,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 30,
+                "playLevel": 29,
                 "totalNotes": 1245
             }
         ],
@@ -24546,7 +24552,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 27,
+                "playLevel": 28,
                 "totalNotes": 1035,
                 "appendReleaseAt": "2024/06/20 11:00:00"
             }
@@ -25120,7 +25126,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 26,
+                "playLevel": 27,
                 "totalNotes": 619
             },
             {
@@ -28599,7 +28605,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 28,
+                "playLevel": 27,
                 "totalNotes": 898
             }
         ],
@@ -29763,7 +29769,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 32,
+                "playLevel": 33,
                 "totalNotes": 1273,
                 "appendReleaseAt": ""
             }
@@ -29925,7 +29931,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 954
             }
         ],
@@ -31026,7 +31032,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 27,
+                "playLevel": 26,
                 "totalNotes": 783
             }
         ],
@@ -31260,7 +31266,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 30,
+                "playLevel": 29,
                 "totalNotes": 1171
             }
         ],
@@ -32022,7 +32028,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 30,
+                "playLevel": 29,
                 "totalNotes": 1053
             }
         ],
@@ -32373,7 +32379,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 32,
+                "playLevel": 31,
                 "totalNotes": 1178
             }
         ],
@@ -35297,7 +35303,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 31,
+                "playLevel": 30,
                 "totalNotes": 1021
             }
         ],
@@ -35361,7 +35367,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 36,
+                "playLevel": 37,
                 "totalNotes": 2357,
                 "appendReleaseAt": "2024/10/10 15:00:00"
             }
@@ -35974,7 +35980,7 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 28,
+                "playLevel": 26,
                 "totalNotes": 980
             },
             {
@@ -36102,7 +36108,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 32,
+                "playLevel": 31,
                 "totalNotes": 1142
             },
             {
@@ -36589,7 +36595,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 32,
+                "playLevel": 31,
                 "totalNotes": 1057
             },
             {
@@ -36725,7 +36731,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 27,
+                "playLevel": 26,
                 "totalNotes": 408
             }
         ],
@@ -38135,7 +38141,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 31,
+                "playLevel": 30,
                 "totalNotes": 1288,
                 "appendReleaseAt": "2025/09/30 00:00:00"
             }
@@ -38960,7 +38966,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 825
             }
         ],
@@ -39108,7 +39114,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 25,
+                "playLevel": 26,
                 "totalNotes": 950,
                 "appendReleaseAt": ""
             }
@@ -39392,7 +39398,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 26,
+                "playLevel": 25,
                 "totalNotes": 607
             }
         ],
@@ -39634,7 +39640,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 28,
+                "playLevel": 27,
                 "totalNotes": 902
             }
         ],
@@ -40239,7 +40245,7 @@
             },
             {
                 "difficulty": "expert",
-                "playLevel": 27,
+                "playLevel": 28,
                 "totalNotes": 1201
             },
             {
@@ -40705,7 +40711,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 28,
+                "playLevel": 27,
                 "totalNotes": 832
             }
         ],
@@ -41822,7 +41828,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 33,
+                "playLevel": 32,
                 "totalNotes": 1821
             },
             {
@@ -43330,7 +43336,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 29,
+                "playLevel": 28,
                 "totalNotes": 935
             }
         ],
@@ -44577,6 +44583,16 @@
                 "type": "セカイver.",
                 "assetbundleName": "se_0695_01",
                 "vo": "天馬 咲希、巡音 ルカ、星乃 一歌、望月 穂波、日野森 志歩"
+            },
+            {
+                "type": "アナザーボーカルver.",
+                "assetbundleName": "an_0695_01",
+                "vo": "天馬 咲希"
+            },
+            {
+                "type": "アナザーボーカルver.",
+                "assetbundleName": "an_0695_02",
+                "vo": "巡音 ルカ"
             }
         ],
         "unit": [
@@ -44925,7 +44941,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 30,
+                "playLevel": 29,
                 "totalNotes": 930
             }
         ],
@@ -44994,7 +45010,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 29,
+                "playLevel": 28,
                 "totalNotes": 1018
             }
         ],
@@ -46524,7 +46540,8 @@
             "MORE MORE JUMP！"
         ],
         "categories": [
-            "3DMV"
+            "3DMV",
+            "2DMV"
         ],
         "time": 120,
         "currentTime": 120.6,
@@ -46715,7 +46732,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 29,
+                "playLevel": 28,
                 "totalNotes": 930
             },
             {
@@ -46993,6 +47010,16 @@
                 "type": "セカイver.",
                 "assetbundleName": "se_0735_01",
                 "vo": "神代 類、MEIKO、天馬 司、鳳 えむ、草薙 寧々"
+            },
+            {
+                "type": "アナザーボーカルver.",
+                "assetbundleName": "an_0735_01",
+                "vo": "神代 類"
+            },
+            {
+                "type": "アナザーボーカルver.",
+                "assetbundleName": "an_0735_02",
+                "vo": "MEIKO"
             }
         ],
         "unit": [
@@ -47482,7 +47509,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 28,
+                "playLevel": 29,
                 "totalNotes": 772
             }
         ],
@@ -48949,7 +48976,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 29,
+                "playLevel": 28,
                 "totalNotes": 1079
             }
         ],
@@ -49190,7 +49217,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 28,
+                "playLevel": 27,
                 "totalNotes": 935
             }
         ],
@@ -49378,7 +49405,7 @@
             },
             {
                 "difficulty": "append",
-                "playLevel": 34,
+                "playLevel": 35,
                 "totalNotes": 1714,
                 "appendReleaseAt": ""
             }
@@ -49710,7 +49737,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 27,
+                "playLevel": 28,
                 "totalNotes": 1056
             }
         ],
@@ -50251,7 +50278,7 @@
             },
             {
                 "difficulty": "master",
-                "playLevel": 26,
+                "playLevel": 25,
                 "totalNotes": 539
             }
         ],
@@ -51072,6 +51099,129 @@
         "basePoint": 115,
         "originalLink": "https://www.nicovideo.jp/watch/sm35330510?rf=nvpc&rp=watch&ra=share&rd=x",
         "isNewlyWrittenMusic": false,
+        "isFullLength": false,
+        "collaboration": "無し",
+        "isLimitedTimeMusic": false
+    },
+    {
+        "id": 837,
+        "assetbundleName": "jacket_s_837",
+        "title": "ミューテーション",
+        "pronunciation": "みゅーてーしょん",
+        "vocals": [
+            {
+                "type": "バーチャル・シンガーver.",
+                "assetbundleName": "vs_0837_01",
+                "vo": "初音 ミク"
+            }
+        ],
+        "unit": [
+            "VIRTUAL SINGER"
+        ],
+        "categories": [
+            "静止画"
+        ],
+        "time": 107,
+        "currentTime": 107.1,
+        "levels": [
+            {
+                "difficulty": "easy",
+                "playLevel": 6,
+                "totalNotes": 141
+            },
+            {
+                "difficulty": "normal",
+                "playLevel": 12,
+                "totalNotes": 251
+            },
+            {
+                "difficulty": "hard",
+                "playLevel": 16,
+                "totalNotes": 420
+            },
+            {
+                "difficulty": "expert",
+                "playLevel": 23,
+                "totalNotes": 545
+            },
+            {
+                "difficulty": "master",
+                "playLevel": 28,
+                "totalNotes": 693
+            }
+        ],
+        "lyricist": "もくろ",
+        "composer": "もくろ",
+        "arranger": "もくろ",
+        "event": "無し",
+        "releaseAt": "2026/12/14 15:00:00",
+        "basePoint": 109,
+        "originalLink": "https://youtu.be/cWWrWLTQyE8?si=jIOZ6oqmUwo34Wdh",
+        "isNewlyWrittenMusic": false,
+        "isFullLength": false,
+        "collaboration": "無し",
+        "isLimitedTimeMusic": false
+    },
+    {
+        "id": 841,
+        "assetbundleName": "jacket_s_841",
+        "title": "ダンサーインザバニー",
+        "pronunciation": "だんさーいんざばにー",
+        "vocals": [
+            {
+                "type": "バーチャル・シンガーver.",
+                "assetbundleName": "vs_0841_01",
+                "vo": "初音 ミク"
+            },
+            {
+                "type": "セカイver.",
+                "assetbundleName": "se_0841_01",
+                "vo": "神代 類、KAITO、天馬 司、鳳 えむ、草薙 寧々"
+            }
+        ],
+        "unit": [
+            "ワンダーランズ×ショウタイム"
+        ],
+        "categories": [
+            "2DMV"
+        ],
+        "time": 113,
+        "currentTime": 113.1,
+        "levels": [
+            {
+                "difficulty": "easy",
+                "playLevel": 6,
+                "totalNotes": 188
+            },
+            {
+                "difficulty": "normal",
+                "playLevel": 12,
+                "totalNotes": 289
+            },
+            {
+                "difficulty": "hard",
+                "playLevel": 16,
+                "totalNotes": 429
+            },
+            {
+                "difficulty": "expert",
+                "playLevel": 24,
+                "totalNotes": 657
+            },
+            {
+                "difficulty": "master",
+                "playLevel": 30,
+                "totalNotes": 891
+            }
+        ],
+        "lyricist": "宮守文学",
+        "composer": "宮守文学",
+        "arranger": "宮守文学",
+        "event": "Grotesque in the Mirror",
+        "releaseAt": "2026/12/11 15:00:00",
+        "basePoint": 111,
+        "originalLink": "無し",
+        "isNewlyWrittenMusic": true,
         "isFullLength": false,
         "collaboration": "無し",
         "isLimitedTimeMusic": false
