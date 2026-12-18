@@ -39141,6 +39141,11 @@
                 "vo": "KAITO、星乃 一歌、天馬 咲希、望月 穂波、日野森 志歩"
             },
             {
+                "type": "アナザーボーカルver.",
+                "assetbundleName": "an_0559_02",
+                "vo": "日野森 志歩"
+            },
+            {
                 "type": "コネクトライブ(DAY2)ver.",
                 "assetbundleName": "cl_0559_01",
                 "vo": "天馬 咲希、天馬 司"
@@ -49776,6 +49781,26 @@
                 "type": "コネクトライブ(DAY2)ver.",
                 "assetbundleName": "cl_0723_01",
                 "vo": "桃井 愛莉、暁山 瑞希"
+            },
+            {
+                "type": "アナザーボーカルver.",
+                "assetbundleName": "an_0723_01",
+                "vo": "宵崎 奏"
+            },
+            {
+                "type": "アナザーボーカルver.",
+                "assetbundleName": "an_0723_02",
+                "vo": "朝比奈 まふゆ"
+            },
+            {
+                "type": "アナザーボーカルver.",
+                "assetbundleName": "an_0723_03",
+                "vo": "東雲 絵名"
+            },
+            {
+                "type": "アナザーボーカルver.",
+                "assetbundleName": "an_0723_04",
+                "vo": "暁山 瑞希"
             }
         ],
         "unit": [
