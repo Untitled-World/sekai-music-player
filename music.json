@@ -5728,6 +5728,11 @@
                 "type": "バーチャル・シンガーver.",
                 "assetbundleName": "vs_0104_01",
                 "vo": "初音 ミク、KAITO"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0104_01",
+                "vo": "KAITO、草薙 寧々"
             }
         ],
         "unit": [
@@ -10913,6 +10918,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0169_02",
                 "vo": "日野森 雫"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0169_01",
+                "vo": "星乃 一歌、日野森 雫"
             }
         ],
         "unit": [
@@ -17830,6 +17840,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0258_07",
                 "vo": "MEIKO"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0258_01",
+                "vo": "日野森 雫、宵崎 奏"
             }
         ],
         "unit": [
@@ -19888,6 +19903,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0286_01",
                 "vo": "日野森 志歩"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0286_01",
+                "vo": "巡音 ルカ、星乃 一歌、望月 穂波、日野森 雫、草薙 寧々"
             }
         ],
         "unit": [
@@ -20656,6 +20676,11 @@
                 "type": "バーチャル・シンガーver.",
                 "assetbundleName": "vs_0296_01",
                 "vo": "初音 ミク、KAITO"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0296_01",
+                "vo": "巡音 ルカ、KAITO"
             }
         ],
         "unit": [
@@ -21387,6 +21412,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0306_02",
                 "vo": "神代 類"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0306_01",
+                "vo": "星乃 一歌、草薙 寧々、朝比奈 まふゆ"
             }
         ],
         "unit": [
@@ -25114,6 +25144,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0358_02",
                 "vo": "朝比奈 まふゆ"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0358_01",
+                "vo": "望月 穂波、宵崎 奏、朝比奈 まふゆ"
             }
         ],
         "unit": [
@@ -33831,6 +33866,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0484_03",
                 "vo": "初音 ミク"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0484_01",
+                "vo": "星乃 一歌、望月 穂波、日野森 雫、宵崎 奏"
             }
         ],
         "unit": [
@@ -34295,6 +34335,11 @@
                 "type": "アナザーボーカルver.",
                 "assetbundleName": "an_0490_01",
                 "vo": "青柳 冬弥"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0490_01",
+                "vo": "望月 穂波、青柳 冬弥"
             }
         ],
         "unit": [
@@ -38930,6 +38975,11 @@
                 "type": "セカイver.",
                 "assetbundleName": "se_0556_01",
                 "vo": "初音 ミク、宵崎 奏、朝比奈 まふゆ、東雲 絵名、暁山 瑞希"
+            },
+            {
+                "type": "コネクトライブ(DAY1)ver.",
+                "assetbundleName": "cl_0556_01",
+                "vo": "KAITO、青柳 冬弥、宵崎 奏、朝比奈 まふゆ"
             }
         ],
         "unit": [
@@ -40410,6 +40460,11 @@
                 "type": "バーチャル・シンガーver.",
                 "assetbundleName": "vs_0579_01",
                 "vo": "初音 ミク"
+            },
+            {
+                "type": "コネクトライブ(DAY1/DAY2)ver.",
+                "assetbundleName": "cl_0579_01",
+                "vo": "巡音 ルカ、KAITO、星乃 一歌、望月 穂波、日野森 雫、青柳 冬弥、草薙 寧々、宵崎 奏、朝比奈 まふゆ"
             }
         ],
         "unit": [
@@ -44642,6 +44697,11 @@
                 "type": "セカイver.",
                 "assetbundleName": "se_0643_01",
                 "vo": "初音 ミク、小豆沢 こはね、白石 杏、東雲 彰人、青柳 冬弥"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0643_01",
+                "vo": "巡音 ルカ、青柳 冬弥"
             }
         ],
         "unit": [
@@ -51765,6 +51825,11 @@
                 "type": "セカイver.",
                 "assetbundleName": "se_0753_01",
                 "vo": "巡音 ルカ、天馬 司、鳳 えむ、草薙 寧々、神代 類"
+            },
+            {
+                "type": "コネクトライブ(DAY2)ver.",
+                "assetbundleName": "cl_0753_01",
+                "vo": "巡音 ルカ、KAITO、青柳 冬弥、草薙 寧々、朝比奈 まふゆ"
             }
         ],
         "unit": [
@@ -53111,6 +53176,77 @@
         "releaseAt": "2026/11/20 15:00:00",
         "basePoint": 122,
         "originalLink": "https://www.youtube.com/watch?v=NgDAc8F4yEA",
+        "isNewlyWrittenMusic": true,
+        "isFullLength": false,
+        "collaboration": "無し",
+        "isLimitedTimeMusic": false
+    },
+    {
+        "id": 778,
+        "assetbundleName": "jacket_s_778",
+        "title": "キラー（REMIX）",
+        "pronunciation": "きらー りみっくす",
+        "vocals": [
+            {
+                "type": "バーチャル・シンガーver.",
+                "assetbundleName": "vs_0778_01",
+                "vo": "初音 ミク"
+            }
+        ],
+        "unit": [
+            "VIRTUAL SINGER"
+        ],
+        "categories": [
+            "静止画"
+        ],
+        "time": 126,
+        "currentTime": 126.1,
+        "levels": [
+            {
+                "difficulty": "easy",
+                "playLevel": 9,
+                "isPlus": false,
+                "totalNotes": 421
+            },
+            {
+                "difficulty": "normal",
+                "playLevel": 15,
+                "isPlus": false,
+                "totalNotes": 505
+            },
+            {
+                "difficulty": "hard",
+                "playLevel": 24,
+                "isPlus": false,
+                "totalNotes": 1096
+            },
+            {
+                "difficulty": "expert",
+                "playLevel": 28,
+                "isPlus": false,
+                "totalNotes": 1612
+            },
+            {
+                "difficulty": "master",
+                "playLevel": 33,
+                "isPlus": true,
+                "totalNotes": 1570
+            },
+            {
+                "difficulty": "append",
+                "playLevel": 35,
+                "isPlus": false,
+                "totalNotes": 1970,
+                "appendReleaseAt": ""
+            }
+        ],
+        "lyricist": "夏代孝明",
+        "composer": "夏代孝明",
+        "arranger": "cosMo@暴走P",
+        "event": "無し",
+        "releaseAt": "2026/12/21 15:00:00",
+        "basePoint": 115,
+        "originalLink": "https://www.youtube.com/watch?v=L6afm5zRaxA",
         "isNewlyWrittenMusic": true,
         "isFullLength": false,
         "collaboration": "無し",
