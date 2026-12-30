@@ -55005,6 +55005,77 @@
         "isLimitedTimeMusic": false
     },
     {
+        "id": 827,
+        "assetbundleName": "jacket_s_827",
+        "title": "まるで二重振り子のセカイ！",
+        "pronunciation": "まるでにじゅうふりこのせかい",
+        "vocals": [
+            {
+                "type": "バーチャル・シンガーver.",
+                "assetbundleName": "vs_0827_01",
+                "vo": "初音 ミク"
+            }
+        ],
+        "unit": [
+            "VIRTUAL SINGER"
+        ],
+        "categories": [
+            "静止画"
+        ],
+        "time": 140,
+        "currentTime": 140.1,
+        "levels": [
+            {
+                "difficulty": "easy",
+                "playLevel": 9,
+                "isPlus": false,
+                "totalNotes": 619
+            },
+            {
+                "difficulty": "normal",
+                "playLevel": 15,
+                "isPlus": false,
+                "totalNotes": 629
+            },
+            {
+                "difficulty": "hard",
+                "playLevel": 24,
+                "isPlus": false,
+                "totalNotes": 1009
+            },
+            {
+                "difficulty": "expert",
+                "playLevel": 31,
+                "isPlus": false,
+                "totalNotes": 1509
+            },
+            {
+                "difficulty": "master",
+                "playLevel": 34,
+                "isPlus": false,
+                "totalNotes": 1569
+            },
+            {
+                "difficulty": "append",
+                "playLevel": 37,
+                "isPlus": false,
+                "totalNotes": 1999,
+                "appendReleaseAt": ""
+            }
+        ],
+        "lyricist": "霧四面体",
+        "composer": "霧四面体",
+        "arranger": "霧四面体",
+        "event": "無し",
+        "releaseAt": "2026/12/26 15:00:00",
+        "basePoint": 118,
+        "originalLink": "https://youtu.be/cgtz26WQaoY?si=mA7O88eNAKFR1L4v",
+        "isNewlyWrittenMusic": false,
+        "isFullLength": false,
+        "collaboration": "無し",
+        "isLimitedTimeMusic": false
+    },
+    {
         "id": 828,
         "assetbundleName": "jacket_s_828",
         "title": "プレデター",
@@ -55271,6 +55342,70 @@
         "basePoint": 111,
         "originalLink": "無し",
         "isNewlyWrittenMusic": true,
+        "isFullLength": false,
+        "collaboration": "無し",
+        "isLimitedTimeMusic": false
+    },
+    {
+        "id": 856,
+        "assetbundleName": "jacket_s_856",
+        "title": "BOSS",
+        "pronunciation": "ぼす",
+        "vocals": [
+            {
+                "type": "バーチャル・シンガーver.",
+                "assetbundleName": "vs_0856_01",
+                "vo": "KAITO"
+            }
+        ],
+        "unit": [
+            "VIRTUAL SINGER"
+        ],
+        "categories": [
+            "静止画"
+        ],
+        "time": 112,
+        "currentTime": 112.1,
+        "levels": [
+            {
+                "difficulty": "easy",
+                "playLevel": 7,
+                "isPlus": false,
+                "totalNotes": 201
+            },
+            {
+                "difficulty": "normal",
+                "playLevel": 12,
+                "isPlus": false,
+                "totalNotes": 320
+            },
+            {
+                "difficulty": "hard",
+                "playLevel": 18,
+                "isPlus": false,
+                "totalNotes": 513
+            },
+            {
+                "difficulty": "expert",
+                "playLevel": 24,
+                "isPlus": false,
+                "totalNotes": 745
+            },
+            {
+                "difficulty": "master",
+                "playLevel": 30,
+                "isPlus": false,
+                "totalNotes": 790
+            }
+        ],
+        "lyricist": "NIL",
+        "composer": "NIL",
+        "arranger": "NIL",
+        "event": "無し",
+        "releaseAt": "2026/12/29 15:00:00",
+        "basePoint": 111,
+        "originalLink": "https://www.youtube.com/watch?v=IQsWxIdNGRI",
+        "isNewlyWrittenMusic": false,
         "isFullLength": false,
         "collaboration": "無し",
         "isLimitedTimeMusic": false
