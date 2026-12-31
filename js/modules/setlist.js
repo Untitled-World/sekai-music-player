@@ -49,7 +49,7 @@ export function initSetlist() {
         }
         const info = el('div', null, 'sl-song-info');
         info.append(el('strong', song.title));
-        info.append(el('small', song.singers.join('・')));
+        info.append(el('small', (song.singerSource === 'virtualSinger' ? 'VS ver.：' : 'セカイver.：') + song.singers.join('・')));
         if (music) {
             const link = el('button', '楽曲を表示', 'sl-link');
             link.type = 'button';

@@ -10,7 +10,7 @@ test('133 unique songs and only historical metadata fields', () => {
     for (const s of songs) {
         assert.ok(Number.isInteger(s.id) && s.id > 0);
         assert.ok(s.title && Array.isArray(s.units) && Array.isArray(s.singers));
-        assert.ok(Object.keys(s).every(k => ['id', 'title', 'shows', 'units', 'singers', 'sixthOrder'].includes(k)));
+        assert.ok(Object.keys(s).every(k => ['id', 'title', 'shows', 'units', 'singers', 'sixthOrder', 'singerSource'].includes(k)));
         for (const [live, role] of Object.entries(s.shows)) {
             assert.ok(['1','2','3','4','5','6'].includes(live));
             assert.ok(['A','B','AB','all'].includes(role));
@@ -80,4 +80,13 @@ test('UI entry points and no new audio sources', () => {
     assert.match(main, /initSetlist\(\)/);
     assert.match(main, /getElementById\('setlistDialog'\)\?\.open/);
     assert.doesNotMatch(ui, /\.mp3|playMusic\(|new Audio\(|audioPlayer\.src/);
+});
+
+test('VS-only songs retain the distinction from SEKAI version singers', () => {
+    const vsOnly = songs.filter(s => s.singerSource === 'virtualSinger');
+    assert.deepEqual(vsOnly.map(s => s.id).sort((a,b)=>a-b), [110,315,368,439,531,578,619,628,722]);
+    assert.ok(songs.every(s=>s.singers.length>0));
+    assert.equal(songs.find(s=>s.id===110).singers.length,6);
+    assert.deepEqual(songs.find(s=>s.id===722).singers,['初音ミク','重音テト']);
+    assert.ok(listHistory(songs,{singer:'重音テト'}).some(s=>s.id===722));
 });

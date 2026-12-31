@@ -368,7 +368,15 @@
     "units": [
       "VIRTUAL SINGER"
     ],
-    "singers": []
+    "singers": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "singerSource": "virtualSinger"
   },
   {
     "id": 76,
@@ -1024,7 +1032,15 @@
     "units": [
       "VIRTUAL SINGER"
     ],
-    "singers": []
+    "singers": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "singerSource": "virtualSinger"
   },
   {
     "id": 366,
@@ -1704,7 +1720,15 @@
     "units": [
       "VIRTUAL SINGER"
     ],
-    "singers": []
+    "singers": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "singerSource": "virtualSinger"
   },
   {
     "id": 596,
@@ -1812,7 +1836,15 @@
     "units": [
       "VIRTUAL SINGER"
     ],
-    "singers": []
+    "singers": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "singerSource": "virtualSinger"
   },
   {
     "id": 585,
@@ -2270,11 +2302,14 @@
     "units": [
       "VIRTUAL SINGER"
     ],
-    "singers": [],
+    "singers": [
+      "初音ミク"
+    ],
     "sixthOrder": {
       "A": 21,
       "B": 21
-    }
+    },
+    "singerSource": "virtualSinger"
   },
   {
     "id": 439,
@@ -2285,11 +2320,24 @@
     "units": [
       "VIRTUAL SINGER"
     ],
-    "singers": [],
+    "singers": [
+      "初音ミク",
+      "flower",
+      "歌愛ユキ",
+      "GUMI",
+      "可不",
+      "星界",
+      "足立レイ",
+      "裏命",
+      "花隈千冬",
+      "VY1",
+      "SOLARIA"
+    ],
     "sixthOrder": {
       "A": 22,
       "B": 22
-    }
+    },
+    "singerSource": "virtualSinger"
   },
   {
     "id": 722,
@@ -2300,11 +2348,15 @@
     "units": [
       "VIRTUAL SINGER"
     ],
-    "singers": [],
+    "singers": [
+      "初音ミク",
+      "重音テト"
+    ],
     "sixthOrder": {
       "A": 23,
       "B": 23
-    }
+    },
+    "singerSource": "virtualSinger"
   },
   {
     "id": 628,
@@ -2315,11 +2367,14 @@
     "units": [
       "VIRTUAL SINGER"
     ],
-    "singers": [],
+    "singers": [
+      "初音ミク"
+    ],
     "sixthOrder": {
       "A": 24,
       "B": 24
-    }
+    },
+    "singerSource": "virtualSinger"
   },
   {
     "id": 531,
@@ -2330,11 +2385,15 @@
     "units": [
       "VIRTUAL SINGER"
     ],
-    "singers": [],
+    "singers": [
+      "初音ミク",
+      "重音テト"
+    ],
     "sixthOrder": {
       "A": 25,
       "B": 25
-    }
+    },
+    "singerSource": "virtualSinger"
   },
   {
     "id": 730,
