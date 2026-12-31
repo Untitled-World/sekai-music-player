@@ -8,6 +8,7 @@ import { elements } from './elements.js';
 
 // モジュール
 import { initTheme, toggleTheme } from './modules/theme.js';
+import { initSetlist } from './modules/setlist.js';
 import { loadFavorites, toggleFavorite } from './modules/favorites.js';
 import { loadPlaylists, savePlaylists, createPlaylist, exportPlaylistIds, deletePlaylist, parseIdString, switchToPlaylistContext, renderPlaylistsList, openAddToPlaylistModal, closeAddToPlaylistModal, closePlaylistsModal, playSmartPlaylist } from './modules/playlist.js';
 import { getActivePlayer, playMusic, playNext, playPrev, togglePlayPause, toggleRepeat, toggleShuffle, setVolume, toggleMute, seekTo, handleSeekStart, handleSeekMove, handleSeekEnd, updateBuffered, getPreferredVocal } from './modules/player.js';
@@ -684,6 +685,7 @@ function initEventListeners() {
 // App.js had initShortcuts inside and calling it.
 function initShortcuts() {
     document.addEventListener('keydown', (e) => {
+        if (document.getElementById('setlistDialog')?.open) return;
         if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
 
         const player = getActivePlayer();
@@ -735,6 +737,7 @@ async function init() {
 
 
     await Promise.all([loadMusicData(), loadLyricsData()]);
+    initSetlist();
 }
 
 if (document.readyState === 'loading') {
