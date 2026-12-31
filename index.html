@@ -80,6 +80,9 @@
                 <h1>SEKAI Music Player</h1>
             </div>
             <div class="header-actions">
+                <button class="action-btn" id="setlistMenuBtn" title="セカライ図鑑" aria-label="セカライ図鑑">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h18v15H3zm2 2v11h14V5zM7 7h10v2H7zm0 4h7v2H7zm3 9h4v2h-4z"/></svg>
+                </button>
                 <button class="action-btn" id="playlistMenuBtn" title="プレイリスト">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                         <path d="M19 9H2v2h17V9zm0-4H2v2h17V5zM2 15h13v-2H2v2zm15-2v6l5-3-5-3z" />
@@ -519,6 +522,37 @@
             </div>
         </div>
     </div>
+
+    <!-- セカライ図鑑（独立したダイアログ） -->
+    <dialog class="sl-dialog" id="setlistDialog" aria-labelledby="setlistHeading">
+        <div class="sl-header"><h2 id="setlistHeading">セカライ図鑑</h2><button type="button" id="setlistClose" aria-label="閉じる">閉じる</button></div>
+        <div class="sl-body">
+            <div class="sl-toolbar">
+                <label>表示
+                    <select id="setlistMode">
+                        <option value="history">歴代1st〜6th</option>
+                        <option value="A">6th 神戸昼</option>
+                        <option value="B">6th 神戸夜</option>
+                        <option value="diff">6th 昼夜の差分</option>
+                    </select>
+                </label>
+                <button type="button" id="setlistSave" class="sl-primary" hidden>公演順でプレイリスト保存</button>
+            </div>
+            <p class="sl-note">6thは神戸昼・神戸夜基準（横浜は昼夜が逆）。1st〜5thの演奏順は未収録。歌唱者はゲーム収録のセカイver.（ない曲はVS ver.）の登録情報で、公演当日の歌唱者ではありません。</p>
+            <div id="setlistFilters" class="sl-fields">
+                <label>曲名・歌唱者・ユニット<input id="setlistQuery" type="search" placeholder="検索"></label>
+                <label>公演<select id="setlistLive"><option value="">すべて</option><option value="1">1st</option><option value="2">2nd</option><option value="3">3rd</option><option value="4">4th</option><option value="5">5th</option><option value="6">6th</option></select></label>
+                <label>区分<select id="setlistRole"><option value="">すべて</option><option value="all">区分なし</option><option value="AB">両公演</option><option value="A">昼（6th神戸昼）</option><option value="B">夜（6th神戸夜）</option></select></label>
+                <label>ユニット<select id="setlistUnit"><option value="">すべて</option></select></label>
+                <label>歌唱者<select id="setlistSinger"><option value="">すべて</option></select></label>
+                <label>披露回数<select id="setlistCount"><option value="">すべて</option><option value="1">1回</option><option value="2">2回</option><option value="3">3回</option><option value="4">4回</option><option value="5">5回</option><option value="6">6回</option></select></label>
+                <label>並び順<select id="setlistSort"><option value="frequency">披露回数順</option><option value="first">初披露順</option><option value="title">曲名順</option></select></label>
+                <button type="button" id="setlistClear">絞り込み解除</button>
+            </div>
+            <p id="setlistStatus" class="sl-status" role="status" aria-live="polite"></p>
+            <div id="setlistResults"></div>
+        </div>
+    </dialog>
 
     <audio id="audioPlayer" preload="auto" crossorigin="anonymous"></audio>
     <audio id="audioPlayerAlt" preload="auto" crossorigin="anonymous"></audio>
